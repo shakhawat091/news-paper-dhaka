@@ -1,0 +1,83 @@
+/* ==========category css=========== */
+
+
+@media (max-width: 720px){
+    html{
+        font-size: 90%;
+    }
+    #category-block{
+        display: none;
+    }
+    #category-none-homeH4{
+        margin-top: 1rem;
+        display: block;
+    }
+    .borderr{
+        border-right: none !important;
+    }
+    .category-box-right-border{
+        border-right: none !important;
+    }
+
+    .flex{
+        display: block;
+        justify-content: center;
+        text-align: center;
+    }
+    .footer-img img{
+        margin-bottom: 1rem;
+    }
+    .footer-a-i{
+        margin: 0 1rem;
+    }
+}
+
+
+@media (max-width: 720px){
+    .borderr{
+        border-right: none !important;
+    }
+    .left-side{
+       display: block !important;
+       margin-bottom: .5rem;
+       margin-left: 5px;
+    }
+    .img-none img{
+       display: block !important;
+    }
+    #add-section-none{
+    display: block;
+    }
+   #add-section-block{
+    display: none;
+   }
+
+   .flex{
+    display: block;
+    justify-content: center;
+    text-align: center;
+    }
+    .footer-img img{
+        margin-bottom: 1rem;
+    }
+    .footer-a-i{
+        margin: 0 1rem;
+    }
+}
+
+
+/* navbar css  */
+@media screen and (max-width: 998px) {
+    #display-none-div{
+        display: none !important;
+    }
+
+ 
+}
+@media screen and (max-width: 608px){
+    .width-img img{
+
+        width: 50% !important;
+    }
+    
+}
